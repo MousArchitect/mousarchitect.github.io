@@ -1,20 +1,21 @@
 # mousarchitect.github.io
 
-MousArchitect's architecture &amp; design portfolio site, built on GitHub Pages
-using a customized version of the [Phantom](https://html5up.net/phantom)
-template by HTML5 UP.
+MousArchitect's architecture and landscape design portfolio site, built on GitHub Pages.
+
+Live site: <https://mousarchitect.github.io/>
 
 ## Structure
 
 - `index.html` — Home
 - `about.html` — About
 - `portfolio.html` — Portfolio
-- `contact.html` — Contact
-- `assets/`, `images/` — template CSS, JS, fonts, and images
+- `services.html` — Services and pricing
+- `contact.html` — Contact form
+- `privacy.html`, `terms.html` — Legal information
+- `assets/`, `images/` — CSS, JavaScript, fonts, and project media
 
-Search the HTML files for `TODO` comments — they mark placeholder copy,
-images, and links that still need real content before this replaces the
-site currently live at mousarchitect.design.
+## Validation
 
-Deployment is automatic via `.github/workflows/static.yml` on every push to
-`main`.
+The GitHub Actions workflow validates HTML, local links, assets, metadata, image alt text, JavaScript syntax, and whitespace before deploying to GitHub Pages.
+
+The site uses a customized version of the Phantom template by HTML5 UP under its CCA 3.0 license; the original attribution and license files are retained in the repository.

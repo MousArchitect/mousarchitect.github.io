@@ -35,6 +35,10 @@ jobs:
         run: npx --yes html-validate@8.25.0 "*.html"
       - name: Check local links, assets, metadata, and image alt text
         run: python3 scripts/check_site.py
+      - name: Check JavaScript syntax and whitespace
+        run: |
+          for file in assets/js/*.js; do node --check "$file"; done
+          git diff --check
 
   deploy:
     name: Deploy to GitHub Pages
