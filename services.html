@@ -153,6 +153,70 @@
 								<p><strong>Bundle pricing:</strong> Bundles use the same founding spots as my other packages: 40% off for my first 30 clients, then 30% off for the next 20. After the founding spots are gone, each bundle stays 10% below booking the two packages separately. Hourly design support beyond the bundle scope is $65/hr; extra renders are $50 each.</p>
 								<p><strong>Scope note:</strong> Bundles are provided as landscape design and residential design and drafting only, not as licensed architectural services. Stamped drawings, engineering, permits, and surveys are not included. Structural items such as stairs, handrails, retaining walls, decks, and pergolas are shown as design intent only.</p>
 							</section>
+							<header id="yard-idea">
+								<h2>Free Yard Idea Concept Preview</h2>
+								<p>Want to see what your yard could look like before booking a package? Share a few photos, your city, and your style, and I'll put together a free rough concept preview and starter plant direction.</p>
+							</header>
+							<section class="box yard-idea-grid">
+								<div class="yard-idea-form-wrap">
+									<form id="yard-idea-form" method="post" action="https://formsubmit.co/mousarchitect.info@gmail.com" enctype="multipart/form-data">
+										<input type="hidden" name="_subject" value="Yard Idea Concept Preview Request" />
+										<input type="hidden" name="_template" value="table" />
+										<input type="hidden" name="_next" value="https://mousarchitect.github.io/services.html?yard_sent=1#yard-idea" />
+										<input type="text" name="_honey" aria-hidden="true" style="display:none" tabindex="-1" autocomplete="off" />
+										<div class="fields">
+											<div class="field half">
+												<label for="yard-name">Name</label>
+												<input type="text" name="name" id="yard-name" placeholder="Your name" required />
+											</div>
+											<div class="field half">
+												<label for="yard-email">Email</label>
+												<input type="email" name="email" id="yard-email" placeholder="you@example.com" required />
+											</div>
+											<div class="field half">
+												<label for="yard-city">City / ZIP</label>
+												<input type="text" name="city" id="yard-city" placeholder="e.g. Tacoma, WA" required />
+											</div>
+											<div class="field half">
+												<label for="yard-style">Preferred style</label>
+												<select name="style" id="yard-style" required>
+													<option value="">Choose a style</option>
+													<option value="Pacific Northwest Native">Pacific Northwest Native</option>
+													<option value="Low-Maintenance / Drought-Tolerant">Low-Maintenance / Drought-Tolerant</option>
+													<option value="Modern &amp; Clean">Modern &amp; Clean</option>
+													<option value="Family-Friendly / Entertaining">Family-Friendly / Entertaining</option>
+													<option value="Cozy Garden Retreat">Cozy Garden Retreat</option>
+													<option value="Not sure yet">Not sure yet</option>
+												</select>
+											</div>
+											<div class="field half">
+												<label for="yard-photos">Yard photos (up to 5 MB)</label>
+												<input type="file" name="attachment" id="yard-photos" accept="image/*" multiple />
+											</div>
+											<div class="field half">
+												<label for="yard-photo-link">Or photo link (optional)</label>
+												<input type="text" inputmode="url" name="photo_link" id="yard-photo-link" placeholder="Google Drive, iCloud, or Dropbox link" />
+											</div>
+											<div class="field">
+												<label for="yard-notes">Notes (optional)</label>
+												<textarea name="notes" id="yard-notes" rows="3" placeholder="Front or backyard, sun/shade, or anything you'd like to keep or change"></textarea>
+											</div>
+										</div>
+										<ul class="actions">
+											<li><button type="submit" class="primary">Request Free Concept Preview</button></li>
+										</ul>
+										<p id="yard-idea-status" class="small-note" role="status" aria-live="polite"></p>
+										<p class="small-note">I review every request myself and follow up by email—nothing is sent automatically. Services are landscape design and residential drafting only, not licensed architectural services.</p>
+									</form>
+								</div>
+								<aside class="yard-idea-example">
+									<figure>
+										<span class="concept-badge">Concept Only</span>
+										<img src="images/northport-riversquare-perspectives.jpg" alt="Concept-only landscape design preview example" width="1984" height="1404" loading="lazy" />
+										<figcaption><strong>Concept Only example:</strong> Visual direction and starter planting idea from my portfolio. Previews are for early visual direction only, not buildable or permitted plans.</figcaption>
+									</figure>
+								</aside>
+							</section>
 							<h2 class="section-bar">Frequently asked questions</h2>
 							<section class="faq">
 								<details><summary>What do I provide?</summary><p>Photos, a short video, basic measurements, and any survey or site information you have. Aerial and county GIS data may supplement the information you provide.</p></details>
@@ -190,6 +254,7 @@
 			<script src="assets/js/breakpoints.min.js"></script>
 			<script src="assets/js/util.js"></script>
 			<script src="assets/js/main.js"></script>
+			<script src="assets/js/yard-idea-form.js"></script>
 
 	</body>
 </html>

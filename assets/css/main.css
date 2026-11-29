@@ -3471,3 +3471,13 @@ body[class*="project-"] .project-meta > div { background: var(--project-surface)
 .founding-line { font-size: .85em; margin-top: -.5em; }
 .founding-line a { border-bottom: 1px dotted currentColor; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Yard Idea concept preview section */
+.yard-idea-grid { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 2em; align-items: start; }
+.yard-idea-form-wrap form { margin-bottom: 0; }
+.yard-idea-form-wrap input[type="file"] { font-size: .85em; padding: .45em 0; width: 100%; }
+.yard-idea-example figure { margin: 0; position: relative; }
+.yard-idea-example img { border-radius: 4px; display: block; height: auto; width: 100%; }
+.yard-idea-example figcaption { color: #5a5a5a; font-size: .85em; line-height: 1.55; margin-top: .75em; }
+.concept-badge { background: #12302E; border-radius: 3px; color: #F5F0E6; display: inline-block; font-size: .72em; font-weight: 700; left: .75em; letter-spacing: .12em; padding: .35em .7em; position: absolute; text-transform: uppercase; top: .75em; }
+@media screen and (max-width: 980px) { .yard-idea-grid { grid-template-columns: 1fr; } }
