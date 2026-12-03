@@ -3334,6 +3334,29 @@ input, select, textarea {
 	.section-bar { background: rgba(0,0,0,0.08); padding: 0.6em 1em; margin: 2em 0 1.5em 0; font-size: 1.5em; letter-spacing: 0; text-transform: none; }
 	.home-about { display: block; }
 
+	/* Square project panels on the home page only */
+	.tiles.home-latest article {
+		overflow: hidden;
+		border-radius: 4px;
+	}
+	.tiles.home-latest article > .image {
+		aspect-ratio: 1 / 1;
+	}
+	.tiles.home-latest article > .image img {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		object-position: center;
+	}
+
+	/* Two projects: fill the row on desktop instead of leaving a third-column gap */
+	@media screen and (min-width: 1281px) {
+		.tiles.home-latest article { width: calc(50% - 2.5em); }
+	}
+	@media screen and (min-width: 981px) and (max-width: 1280px) {
+		.tiles.home-latest article { width: calc(50% - 1.25em); }
+	}
+
 /* Services pricing */
 .price {
 font-size: 1.75em;
