@@ -3349,13 +3349,6 @@ input, select, textarea {
 		object-position: center;
 	}
 
-	/* Two projects: fill the row on desktop instead of leaving a third-column gap */
-	@media screen and (min-width: 1281px) {
-		.tiles.home-latest article { width: calc(50% - 2.5em); }
-	}
-	@media screen and (min-width: 981px) and (max-width: 1280px) {
-		.tiles.home-latest article { width: calc(50% - 1.25em); }
-	}
 
 /* Services pricing */
 .price {
@@ -3419,6 +3412,7 @@ body.project-northport { --project-bg: #e7eee3; --project-surface: rgba(255,255,
 body.project-knight { --project-bg: #eeeee5; --project-surface: rgba(255,255,255,.5); --project-accent: #596752; --project-line: rgba(89,103,82,.3); }
 body.project-makkah { --project-bg: #e7edef; --project-surface: rgba(255,255,255,.5); --project-accent: #27434a; --project-line: rgba(39,67,74,.3); }
 body.project-eco { --project-bg: #e8f4fb; --project-surface: rgba(255,255,255,.56); --project-accent: #1466a8; --project-line: rgba(20,102,168,.28); }
+body.project-cables { --project-bg: #efe6d4; --project-surface: rgba(255,255,255,.55); --project-accent: #5c4a2a; --project-line: rgba(92,74,42,.28); }
 body[class*="project-"] { background: var(--project-bg); }
 body[class*="project-"] h1, body[class*="project-"] h2, body[class*="project-"] h3 { color: var(--project-accent); }
 body[class*="project-"] a { color: var(--project-accent); }
