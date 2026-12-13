@@ -143,3 +143,8 @@ body[class*="project-"] .project-meta > div { background: var(--project-surface)
 .founding-line { font-size: .85em; margin-top: -.5em; }
 .founding-line a { border-bottom: 1px dotted currentColor; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Footer scope disclaimer */
+#footer .footer-scope { clear: both; color: #656565; font-size: 0.75em; line-height: 1.5; margin: 0.75em 0 0; max-width: 60em; }
+#footer > .inner .footer-scope { width: 100%; }
+.process-note { margin-top: 1.25em; max-width: 48em; }
