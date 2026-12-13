@@ -3506,3 +3506,32 @@ body[class*="project-"] .project-meta > div { background: var(--project-surface)
 .area-gallery .area-board a { display: block; border-bottom: 0; cursor: zoom-in; }
 .area-gallery .area-board img { box-shadow: 0 6px 24px rgba(47, 62, 47, .14); }
 .area-gallery .area-board figcaption { text-align: center; }
+/* Northport Thrive render galleries (editorial mosaic) */
+.render-gallery { display: grid; gap: 8px; grid-auto-flow: dense; grid-auto-rows: 7.2vw; grid-template-columns: repeat(12, minmax(0, 1fr)); margin: 1.5em 0 2em; }
+.render-gallery .rg-item { background: #dfe6da; border-bottom: 0; cursor: zoom-in; display: block; overflow: hidden; position: relative; }
+.render-gallery .rg-item img { display: block; height: 100%; object-fit: cover; transition: transform .6s ease; width: 100%; }
+.render-gallery .rg-item:hover img, .render-gallery .rg-item:focus-visible img { transform: scale(1.03); }
+.render-gallery .rg-item:focus-visible { outline: 2px solid #315944; outline-offset: 2px; }
+.render-gallery .rg-cap { background: linear-gradient(to top, rgba(20,30,22,.62), rgba(20,30,22,0)); bottom: 0; color: #fff; font-size: .68em; font-weight: 600; left: 0; letter-spacing: .16em; padding: 2.4em 1.1em .9em; position: absolute; right: 0; text-transform: uppercase; }
+.render-gallery .rg-slide { background: #f0efe6; }
+.render-gallery .rg-slide img { object-fit: contain; }
+.render-gallery .rg-slide .rg-cap { background: none; color: #315944; }
+.render-gallery .pc img { object-position: 50% 55%; }
+.render-gallery .pl img { object-position: 30% 60%; }
+.render-gallery .pb img { object-position: 50% 62%; }
+.render-gallery .c3 { grid-column: span 3; } .render-gallery .c4 { grid-column: span 4; } .render-gallery .c5 { grid-column: span 5; }
+.render-gallery .c7 { grid-column: span 7; } .render-gallery .c8 { grid-column: span 8; } .render-gallery .c12 { grid-column: span 12; }
+.render-gallery .r2 { grid-row: span 2; } .render-gallery .r3 { grid-row: span 3; } .render-gallery .r4 { grid-row: span 4; }
+.render-gallery .r5 { grid-row: span 5; } .render-gallery .r6 { grid-row: span 6; } .render-gallery .r7 { grid-row: span 7; }
+.render-gallery.rg-riversquare { margin-bottom: 1em; }
+.render-gallery.rg-riversquare-interiors { grid-auto-rows: 5.6vw; margin-top: .6em; }
+.rg-label { font-size: .8em; font-weight: 600; letter-spacing: .16em; margin: 1.6em 0 0; text-transform: uppercase; }
+@media screen and (min-width: 1681px) { .render-gallery, .render-gallery.rg-riversquare-interiors { grid-auto-rows: 7.2em; } .render-gallery.rg-riversquare-interiors { grid-auto-rows: 5.6em; } }
+@media screen and (max-width: 736px) {
+	.render-gallery, .render-gallery.rg-riversquare-interiors { gap: 6px; grid-auto-rows: auto; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	.render-gallery .rg-item { aspect-ratio: 4 / 3; grid-column: span 1; grid-row: auto; }
+	.render-gallery .rg-item.rg-hero, .render-gallery .rg-item.rg-slide { aspect-ratio: 16 / 10; grid-column: 1 / -1; }
+	.render-gallery .rg-slide { aspect-ratio: 4 / 3; }
+	.render-gallery .rg-cap { font-size: .6em; padding: 1.6em .7em .6em; }
+}
+@media (prefers-reduced-motion: reduce) { .render-gallery .rg-item img { transition: none; } }
