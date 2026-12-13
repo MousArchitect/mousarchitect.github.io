@@ -3500,3 +3500,9 @@ body[class*="project-"] .project-meta > div { background: var(--project-surface)
 #footer .footer-scope { clear: both; color: #656565; font-size: 0.75em; line-height: 1.5; margin: 0.75em 0 0; max-width: 60em; }
 #footer > .inner .footer-scope { width: 100%; }
 .process-note { margin-top: 1.25em; max-width: 48em; }
+
+/* Northport Thrive area presentation boards */
+.area-gallery .area-board { margin: 1.25em auto 1.5em; max-width: 44em; }
+.area-gallery .area-board a { display: block; border-bottom: 0; cursor: zoom-in; }
+.area-gallery .area-board img { box-shadow: 0 6px 24px rgba(47, 62, 47, .14); }
+.area-gallery .area-board figcaption { text-align: center; }
